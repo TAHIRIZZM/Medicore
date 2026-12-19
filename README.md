@@ -192,7 +192,7 @@ wad hackathon/
 
 2. **Point of Sale (POS) Flow**:
    - Press <kbd>F2</kbd> or click **"Point of Sale"**.
-   - Select a customer (e.g. *Rajesh Sharma*) or keep *Walk-in*.
+   - Select a customer (e.g. *Demo Patient 01*) or keep *Walk-in*.
    - Click **Dolo 650** and **Pan-D Capsule** to add to cart.
    - Adjust quantities using the `+` / `-` controls.
    - Enter a discount (e.g. `20`).
@@ -203,7 +203,7 @@ wad hackathon/
 
 3. **Prescription to POS Auto-Handover**:
    - Click **"Prescriptions"** in the sidebar.
-   - Select pending prescription **RX-2026-095** (*Tanvi Deshmukh*).
+   - Select pending prescription **RX-2026-095** (*Demo Patient 08*).
    - Click **"View Rx"** to inspect doctor credentials, clinical diagnosis, and medications.
    - Click **"Approve Rx"**, then click **"Dispense to POS Billing"**.
    - Notice how it automatically loads the cart with the prescribed dosages, selects the customer, and sets the doctor reference!
